@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Tarea2MJJF</string>
+    <string name="blue_pikmin">Pikmin Azul</string>
+    <string name="glow_pikmin">Pikmin Luminoso</string>
+    <string name="ice_pikmin">Pikmin Hielo</string>
+    <string name="purple_pikmin">Pikmin Morado</string>
+    <string name="red_pikmin">Pikmin Rojo</string>
+    <string name="rock_pikmin">Pikmin Pétreo</string>
+    <string name="white_pikmin">Pikmin Blanco</string>
+    <string name="winged_pikmin">Pikmin Alado</string>
+    <string name="yellow_pikmin">Pikmin Amarillo</string>
+</resources>
